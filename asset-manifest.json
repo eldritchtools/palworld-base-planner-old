@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/palworld-base-planner/static/css/main.b6ecf08a.css",
-    "main.js": "/palworld-base-planner/static/js/main.3dfc172b.js",
-    "static/js/453.23f80942.chunk.js": "/palworld-base-planner/static/js/453.23f80942.chunk.js",
-    "index.html": "/palworld-base-planner/index.html",
-    "main.b6ecf08a.css.map": "/palworld-base-planner/static/css/main.b6ecf08a.css.map",
-    "main.3dfc172b.js.map": "/palworld-base-planner/static/js/main.3dfc172b.js.map",
-    "453.23f80942.chunk.js.map": "/palworld-base-planner/static/js/453.23f80942.chunk.js.map"
+    "main.css": "/palworld-base-planner-old/static/css/main.b6ecf08a.css",
+    "main.js": "/palworld-base-planner-old/static/js/main.ad02aea6.js",
+    "static/js/453.f5f762fc.chunk.js": "/palworld-base-planner-old/static/js/453.f5f762fc.chunk.js",
+    "index.html": "/palworld-base-planner-old/index.html",
+    "main.b6ecf08a.css.map": "/palworld-base-planner-old/static/css/main.b6ecf08a.css.map",
+    "main.ad02aea6.js.map": "/palworld-base-planner-old/static/js/main.ad02aea6.js.map",
+    "453.f5f762fc.chunk.js.map": "/palworld-base-planner-old/static/js/453.f5f762fc.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.b6ecf08a.css",
-    "static/js/main.3dfc172b.js"
+    "static/js/main.ad02aea6.js"
   ]
 }
